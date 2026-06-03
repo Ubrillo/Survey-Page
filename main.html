@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>survey form</title>
+	
+	<style>
+		body{
+			margin: 0px;
+			padding: 0px;
+			max-width: 100%;
+			background-color: white; 
+			background-image: url('https://pointeperfect.co.uk/wp-content/uploads/2020/06/Online-Shopping.jpg');
+			background-size: 50%;
+			background-color: gray; 
+			background-repeat: repeat;
+            
+			}
+			
+		h1:hover{
+		box-shadow: 0px 2px 20px red;
+		
+		}
+		
+		#wrapper{
+			margin: auto;
+			max-width: 100%;
+			height: auto;
+			border-radius: 5px;
+			padding-top: 70px;
+			display: block;
+			}
+		
+		h1{
+			text-align: center;
+			font-family: Trebuchet MS;
+			color: white;
+			background-color: red;
+			opacity: 0.9;
+			max-width: 650px;
+			margin: auto;
+			border-radius: 20px;
+			border: 3px solid white;
+			padding: 5px;
+			display: block;
+			}
+		
+		#description{
+			margin: auto;
+			text-align: center;
+			margin-top: 10px;
+			border: 1px solid red;
+			border-radius: 25px;
+			max-width: 600px;
+			font-family: pristina;
+			font-weight: 20px;
+			font-size: 1.5em;
+			padding: 10px;
+			background-color: white;
+			display: block;
+			}
+		
+		#main{
+			margin: auto;
+			max-width: 700px;
+			height: auto;
+			border-radius: 5px;
+			margin-top: 40px;
+			font-family: tahoma;
+			font-weight: 20px;
+			display: block;
+			}
+		
+		#survey-form{
+			max-width: 600px;
+			padding: 50px;
+			font-size: 20px;
+			font-weight: 10px;
+			background-color: #1b1b32;
+			opacity: 0.95;
+			color: white;
+			border-radius: 5px;
+			display: block;
+            padding-bottom: 5px;
+			}
+		
+		.flex{
+			--width: 100%;
+			--height: 25px;
+			--color: black;
+			}
+		
+		#name{
+			width: var(--width);
+			height: var(--height);
+			color: var(--color);
+			border-radius: 5px;
+			font-weight: bold;
+            font-family: Trebuchet MS;
+            font-size: 0.9em;
+			}
+		
+		#email{
+			width: var(--width);
+			height: var(--height);
+			color: var(--color);
+			border-radius: 5px;
+			font-weight: bold;
+            font-family: Trebuchet MS;
+            font-size: 0.9em;;
+			}
+		
+		#number{
+			width: var(--width);
+			height: var(--height);
+			color: var(--color);
+			border-radius: 5px;
+			font-weight: bold;
+            font-family: Trebuchet MS;
+            font-size: 0.9em;
+			}
+		
+		#comment{
+		width: 60%;
+		height: 100px;
+        font-size: 0.9em;
+        font-family: Trebuchet MS;
+		}
+		
+		#submit{
+			width: var(--width);
+			height: 50px;
+			background-color: #03C04A;
+			font-size: 20px;
+			border-radius: 25px;
+			color: white;
+			border: 1px solid white;
+			opacity: 0.7;
+			}
+				
+		@media (max-width: 700px){
+			#wrapper{
+			padding: 20px;
+			}
+		}
+		
+	</style>
+</head>
+
+<body>
+<div class="bgimg">
+	<div id="wrapper">
+		<h1 id="title"> Jungo Online Shopping Mall </h1>
+		<p id="description"><b>Order Your Desired Products Online with Jungo Online Shoping Mall</b></p>
+		<div id="main">
+			<form id="survey-form" class="flex">
+
+				<label for="name" id="name-label">Name</label><br />
+				<input type="text" id="name" placeholder="Input your name!" required><br />
+                <p>
+				<label for="email" id="email-label">Email</label><br />
+				<input type="email" id="email"  placeholder="Input your email" required><br />
+				<p>
+				<label for="number" id="number-label">Number</label><br />
+				<input type="number" id="number" max="10" min="4" placeholder="Input your number">
+		
+				<p>
+				<label for="laptops" >Choose a laptop brand</label><br />
+				<select name="Laptops" id="dropdown">
+					<option value="dell">Dell</option>
+					<option value="hp">Hp</option>
+					<option value="toshiba">Toshiba</option>
+					<option value="acer">Acer</option>
+					<option value="apple">Apple</option>
+				</select>
+			
+				<p> OUTDOOR GAMES</p>
+				<input type="radio" id="football" name="outdoor-sports" value="football">
+				<label for="football">Football</label><br />
+				<input type="radio" id="long-tenis" name="outdoor-sports" value="long-tenis">
+				<label for="long-tenis">Long Tenis</label><br />
+				<input type="radio" id="car-racing" name="outdoor-sports" value="car-racing">
+				<label for="car-racing">Car Racing</label>
+			
+				<p>INDOOR GAMES</p>
+				<input type="radio" id="table-tenis" name="indoor-sports" value="table-tenis">
+				<label for="table-tenis">Table Tenis</label><br />
+				<input type="radio" id="card" name="indoor-sports" value="card">
+				<label for="card">Card</label><br />
+				<input type="radio" id="hide-seek" name="indoor-sports" value="hide-seek">
+				<label for="hide-seek">Hide-Seek</label>
+			
+				<p>Choose your Phone Brand</p>
+				<input type="checkbox" id="iphone" value="iphone">
+				<label for="iPhone">iphone</label><br />
+				<input type="checkbox" id="samsung" value="samsung">
+				<label for="samsung">iphone</label><br />
+				<input type="checkbox" id="ifinix" value="infinix">
+				<label for="infinix">Infinix</label>
+			
+				<p>Comment:<br />
+				<textarea name="comment" id="comment" placeholder="Enter your comments.."></textarea>
+				
+				<p>
+				<button type="submit" id="submit">Submit</button>
+			</form>
+		</div>
+	</div>
+</div>
+</body>
+<script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+</html>
